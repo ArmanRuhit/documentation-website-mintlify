@@ -12,7 +12,13 @@ body {
     max-width: 1276px;
     min-width: 1240px;
     padding: 32px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
+.navbar-section {
+    width: 100%;
 }
 
 .navbar {
@@ -21,6 +27,8 @@ body {
     align-items: center;
     justify-content: space-between;
 }
+
+
 
 .logo {
     height: 25px;
@@ -80,10 +88,21 @@ a.start {
     border: none;
 }
 
+.email {
+    height: 28px;
+    display: flex;
+    align-items: center;
+}
+
 .email a {
     border: 1px solid white;
-    padding: 2px 8px;
+    padding: 6px 8px;
     border-radius: 16px;
     background-color: white;
     color: black;
+}
+
+
+.documentation-preview {
+    margin-top: 50px;
 }
