@@ -1,0 +1,89 @@
+* {
+    color: white;
+    font-family: "inter";
+    font-size: 16px;
+    margin: 0 auto;
+    text-decoration: none;
+
+}
+
+body {
+    background-color: #08090A;
+    max-width: 1276px;
+    min-width: 1240px;
+    padding: 32px 16px;
+
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 25px;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.buttons a {
+    padding: 8px 16px;
+    border-radius: 32px;
+}
+
+a.sales {
+    border: 1px solid transparent;
+    background-color: #112337;
+}
+
+a.start {
+    border: 1px solid white;
+    background-color: white;
+    color: black;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    padding: 128px 0;
+    justify-content: center;
+    text-align: center;
+    gap: 32px;
+}
+
+.title h1 {
+    font-size: 64px;
+}
+
+.sub-title p {
+    font-size: 24px;
+}
+
+.email {
+    border: 1px solid white;
+    border-radius: 32px;
+    padding: 8px;
+}
+
+.email input {
+    background-color: transparent;
+    border: none;
+}
+
+.email a {
+    border: 1px solid white;
+    padding: 2px 8px;
+    border-radius: 16px;
+    background-color: white;
+    color: black;
+}
